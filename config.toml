@@ -1,0 +1,86 @@
+/* Paleta sobria y elegante: #0039a6 + blanco + acentos suaves */
+:root {
+    --azul-principal: #0039a6;
+    --azul-oscuro: #002366;
+    --azul-suave: #f2f6fc;
+    --borde-sutil: #d6e0f0;
+    --texto-principal: #1a2433;
+    --texto-secundario: #526071;
+    --acento-dorado: #b88b1e;
+}
+
+/* Fondo general y tipografía limpia */
+.stApp {
+    background-color: #ffffff;
+    color: var(--texto-principal);
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+}
+
+/* Barra lateral con contraste elegante */
+[data-testid="stSidebar"] {
+    background-color: var(--azul-suave);
+    border-right: 1px solid var(--borde-sutil);
+}
+
+[data-testid="stSidebar"] [data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: #ffffff;
+    border: 1px solid var(--borde-sutil);
+    border-top: 4px solid var(--azul-principal);
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0, 57, 166, 0.06);
+}
+
+/* Títulos principales */
+h1, .stTitle {
+    color: var(--azul-oscuro) !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.02em;
+}
+
+h2, .stSubheader {
+    color: var(--azul-principal) !important;
+    font-weight: 600 !important;
+}
+
+h3, .stHeader {
+    color: var(--texto-principal) !important;
+    font-weight: 600 !important;
+}
+
+/* Tarjetas de Inicio (columnas con borde superior sutil) */
+[data-testid="column"] > div {
+    background-color: var(--azul-suave);
+    border: 1px solid var(--borde-sutil);
+    border-top: 3px solid var(--azul-principal);
+    border-radius: 10px;
+    padding: 1rem 1.15rem;
+    box-shadow: 0 2px 8px rgba(0, 57, 166, 0.04);
+}
+
+/* Contenedor de respuesta en las páginas de preguntas */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-radius: 10px;
+    border-color: var(--borde-sutil);
+}
+
+/* Detalle elegante en captions y divisores */
+[data-testid="stCaptionContainer"] {
+    color: var(--texto-secundario) !important;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    font-size: 0.75rem !important;
+    font-weight: 600;
+}
+
+hr {
+    border-color: var(--borde-sutil) !important;
+    opacity: 0.8;
+}
+
+/* Acordeón ("Ver una fila de la base de datos") */
+[data-testid="stExpander"] {
+    background-color: #ffffff;
+    border: 1px solid var(--borde-sutil);
+    border-left: 4px solid var(--acento-dorado);
+    border-radius: 8px;
+}
